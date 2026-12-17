@@ -26,10 +26,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a recent Bachelor of Pharmacy (B.Pharm) graduate from **[Islamic University, Bangladesh](https://iu.ac.bd/)**, currently working as a Research Assistant at **[CHIRAL Bangladesh](https://chiralbd.github.io/)**, an independent research organisation based in Dhaka, Bangladesh.
+I am a recent Bachelor of Pharmacy (B.Pharm) graduate from [Islamic University, Bangladesh](https://iu.ac.bd/), currently working as a Research Assistant at **[CHIRAL Bangladesh](https://chiralbd.github.io/)**, an independent research organisation based in Dhaka, Bangladesh.
 
-I have research experience in preclinical drug discovery, encompassing the phytochemical characterisation of underexplored mangrove plants, *in vitro* and *in vivo* pharmacological evaluation, and computational prioritisation of promising drug candidates.
+I have research experience in preclinical drug discovery, encompassing the phytochemical characterisation of **underexplored mangrove plants**, in vitro and in vivo pharmacological evaluation, and computational prioritisation of promising drug candidates.
 
-As the **Group Leader of the In Silico Medicine Team at [CHIRAL Bangladesh](https://chiralbd.github.io/)**, I lead cancer-focused research integrating publicly available multi-omics data, patient stratification, therapeutic target identification, and computational drug design for precision medicine. I also contribute to academic training and mentor professional courses on modern drug discovery at **[DeepBio Limited](DEEPBIO_URL)**, an AI and bioinformatics startup affiliated with CHIRAL Bangladesh.
+As the **Group Leader of the In Silico Medicine Team at [CHIRAL Bangladesh](https://chiralbd.github.io/people/)**, I lead cancer-focused research integrating publicly available multi-omics data, patient stratification, therapeutic target identification, and computational drug design for precision medicine. I also contribute to academic training and mentor professional courses on modern drug discovery at **[DeepBio Limited](https://deepbioltd.com/)**, an AI and bioinformatics startup affiliated with CHIRAL Bangladesh.
 
-My primary research interest is cancer biology, particularly therapy-resistant malignancies. I aspire to pursue postgraduate studies in **Cancer Biology or Clinical Oncology**, focusing on translating computational discoveries into experimentally and clinically validated therapeutic strategies.
+My primary research interest is cancer biology, particularly therapy-resistant malignancies. **I aspire to pursue postgraduate studies in Cancer Biology or Clinical Oncology**, focusing on translating computational discoveries into experimentally and clinically validated therapeutic strategies.
