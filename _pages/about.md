@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a recent Bachelor of Pharmacy (B.Pharm) graduate from [Islamic University, Bangladesh](https://iu.ac.bd/), currently working as a Research Assistant at **[CHIRAL Bangladesh](https://chiralbd.github.io/)**, an independent research organisation based in Dhaka, Bangladesh.
+I am a recent Bachelor of Pharmacy (B.Pharm) graduate from **[Islamic University, Bangladesh](https://iu.ac.bd/)**, currently working as a Research Assistant at **[CHIRAL Bangladesh](https://chiralbd.github.io/)**, an independent research organisation based in Dhaka, Bangladesh.
 
 I have research experience in preclinical drug discovery, encompassing the phytochemical characterisation of **underexplored mangrove plants**, in vitro and in vivo pharmacological evaluation, and computational prioritisation of promising drug candidates.
 
